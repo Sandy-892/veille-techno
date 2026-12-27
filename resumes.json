@@ -1,5 +1,23 @@
 [
  {
+  "id": "v261227-mongodb",
+  "titre": "MongoDB Ops Manager : le compte admin peut être volé",
+  "theme": "Cybersécurité",
+  "date": "2026-12-27",
+  "texte": "Ops Manager est la console qui gère des bases MongoDB sur ses propres serveurs. La faille CVE-2026-155101 (9,3 sur 10) permet de changer le mot de passe de l'administrateur à distance, sans avoir de compte. L'attaquant s'inscrit avec un nom presque identique.\n\nVersions touchées : 8.0.0 à 8.0.28 et 9.0.0 à 9.0.2. Le moteur MongoDB et Atlas ne sont pas concernés.\n\nAucune attaque réelle n'est signalée, mais un code d'exploitation est public.\n\nQue faire :\n- installer la 8.0.29 ou la 9.0.3 ;\n- en attendant, désactiver l'inscription libre, active par défaut, puis redémarrer Ops Manager.",
+  "lien": "https://www.it-connect.fr/faille-mongodb-ops-manager-cve-2026-155101/",
+  "cree": 1798385700000
+ },
+ {
+  "id": "v261227-smb",
+  "titre": "Windows : une faille SMB sans correctif",
+  "theme": "Cybersécurité",
+  "date": "2026-12-27",
+  "texte": "SMB sert à partager des fichiers en réseau. La faille CVE-2026-126983 (7,4 sur 10) permet de falsifier la signature des échanges et de se faire passer pour un utilisateur connecté.\n\nVersions touchées : Windows 11 (23H2 à 26H2), Windows Server 2022 et 2025. Samba est aussi concerné, mais déjà corrigé.\n\nL'attaquant doit pouvoir intercepter le trafic. Microsoft ne connaît pas d'attaque réelle, mais un code de démonstration circule.\n\nQue faire en attendant le correctif, au choix :\n- exiger le chiffrement SMB (les très vieux clients ne pourront plus se connecter) ;\n- retirer l'algorithme AES-GMAC, sauf avec SMB Direct (risque d'écran bleu).",
+  "lien": "https://www.it-connect.fr/faille-smb-windows-cve-2026-126983/",
+  "cree": 1798384864795
+ },
+ {
   "id": "v1227-eztv",
   "titre": "EZTV piraté : des virus à la place des séries",
   "theme": "Cybersécurité",
@@ -16,6 +34,51 @@
   "texte": "Le blog tech Korben.info a un nouveau design. Une barre en bas de l'écran donne accès aux logiciels, aux services, à la recherche et au mode sombre.\n\nDeux nouveautés :\n- Korben Bot, une IA qui répond à partir des articles du site. L'auteur prévient qu'elle peut se tromper.\n- Korben Care, un guide pas à pas en cas de problème (piratage, photos effacées, téléphone dans l'eau).",
   "lien": "https://korben.info/bienvenue-nouveau-korben-info.html",
   "cree": 13
+ },
+ {
+  "id": "v261226-distrobox",
+  "titre": "Distrobox 2.0 : plusieurs Linux dans un terminal",
+  "theme": "Outils",
+  "date": "2026-12-26",
+  "texte": "Distrobox permet d'utiliser une autre distribution Linux (Fedora, Alpine…) dans un conteneur, sans machine virtuelle. Il s'appuie sur Podman ou Docker. Les applications graphiques s'affichent sur le bureau.\n\nLa version 2.0 est réécrite en Go et tient dans un seul fichier. Les anciens conteneurs marchent toujours.\n\nPour essayer :\n- « distrobox create --image alpine test »\n- « distrobox enter test -- sh -l »\n\nAttention : ce n'est pas un bac à sable. Un programme lancé dedans peut lire et modifier les fichiers personnels. Il vaut mieux utiliser Podman sans droits root, car avec Docker, le root du conteneur peut agir sur la machine.",
+  "lien": "https://korben.info/distrobox-linux-dans-terminal-linux.html",
+  "cree": 1798385700002
+ },
+ {
+  "id": "v261226-patchtuesday",
+  "titre": "Microsoft : 6 498 failles corrigées en 2026",
+  "theme": "Cybersécurité",
+  "date": "2026-12-26",
+  "texte": "Le Patch Tuesday est le jour du mois où Microsoft publie ses correctifs. En 2026, il a corrigé 6 498 failles, près de six fois plus qu'en 2025.\n\nLa cause principale : l'IA aide à trouver beaucoup plus de failles, même dans du code déjà vérifié.\n\nLe nombre de failles déjà exploitées par des pirates reste stable : 25, contre 24 en 2025.\n\nÀ retenir :\n- Installer vite les mises à jour. En août, moins de la moitié des PC d'entreprise étudiés étaient à jour après deux semaines.\n- Windows Server 2016 reçoit son dernier Patch Tuesday le 12 janvier 2027, sauf support étendu (ESU).",
+  "lien": "https://www.it-connect.fr/patch-tuesday-bilan-2026/",
+  "cree": 1798385700001
+ },
+ {
+  "id": "v261226-kali",
+  "titre": "Kali Linux 2026.4 : cinq nouveaux outils",
+  "theme": "Outils",
+  "date": "2026-12-26",
+  "texte": "Kali Linux est un système fait pour les tests de sécurité. La version 2026.4 apporte GNOME 51, le noyau Linux 7.2 et 148 paquets mis à jour.\n\nLes nouveaux outils :\n- cryptolyzer : analyse le chiffrement d'un service (TLS, SSH…) ;\n- koi : gère plusieurs reverse shells sur un seul port ;\n- rekono : automatise la recherche de la surface d'attaque ;\n- scrappy : crée une liste de mots à partir d'un PDF ;\n- zeditor : l'éditeur de code Zed.\n\nMise à jour : « sudo apt update && sudo apt full-upgrade ». Vérifier ensuite qu'Anacron est en version 2.3-53.1 ou plus, car l'ancienne contenait une porte dérobée.",
+  "lien": "https://www.it-connect.fr/kali-linux-2026-4-nouveautes/",
+  "cree": 1798384864798
+ },
+ {
+  "id": "v261226-zerotier",
+  "titre": "ZeroTier piraté : réseaux VPN à recréer",
+  "theme": "Cybersécurité",
+  "date": "2026-12-26",
+  "texte": "ZeroTier permet de créer des réseaux VPN entre appareils. Un pirate a eu accès à ses systèmes du 18 au 22 décembre.\n\nIl a peut-être atteint les clés qui gèrent les réseaux hébergés par ZeroTier. Avec elles, on pourrait ajouter un appareil inconnu dans un réseau. Rien ne prouve qu'elles ont servi. Des noms, e-mails et mots de passe hachés d'administrateurs ont aussi pu être vus.\n\nLes contrôleurs auto-hébergés ne seraient pas concernés.\n\nQue faire :\n- recréer ses réseaux et y reconnecter les appareils ;\n- changer son mot de passe et refaire la double authentification ;\n- surveiller les appareils inconnus.",
+  "lien": "https://www.it-connect.fr/zerotier-piratage-cles-controleur/",
+  "cree": 1798384864797
+ },
+ {
+  "id": "v261226-anacron",
+  "titre": "Linux : une porte dérobée cachée dans Anacron",
+  "theme": "Cybersécurité",
+  "date": "2026-12-26",
+  "texte": "Anacron lance les tâches planifiées manquées quand la machine était éteinte. Google y a trouvé une porte dérobée, présente depuis un an (CVE-2026-159651). Elle exécute du code en root si l'attaquant peut déjà écrire un fichier sur la machine.\n\nSystèmes touchés : Debian testing et unstable, Ubuntu 26.10 et Kali. Debian 12 et 13 et les Ubuntu LTS ne le sont pas.\n\nQue faire :\n- Vérifier sa version avec « apt-cache policy anacron ».\n- Installer la 2.3-53.1 (Debian, Kali) ou la 2.3-50ubuntu1.1 (Ubuntu).\n- Chercher des traces dans /tmp avant de redémarrer.\n\nAucune attaque n'est signalée pour l'instant.",
+  "lien": "https://www.it-connect.fr/anacron-porte-derobee-linux-cve-2026-159651/",
+  "cree": 1798384864796
  },
  {
   "id": "v1226-ia",
