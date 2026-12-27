@@ -1,0 +1,128 @@
+[
+ {
+  "id": "v1227-eztv",
+  "titre": "EZTV piraté : des virus à la place des séries",
+  "theme": "Cybersécurité",
+  "date": "2026-12-27",
+  "texte": "Le site de torrents EZTV a été piraté. Presque tous les liens donnent maintenant un fichier .zip qui cache un programme Windows dangereux.\n\nComment le repérer : une vidéo est en .mkv ou .avi, jamais en .zip ou .exe. Le fichier piégé est aussi trop léger (118 Mo dans l'exemple).\n\nQue faire :\n- Fichier seulement téléchargé : le supprimer sans l'ouvrir.\n- Programme lancé : couper le réseau, changer ses mots de passe depuis un autre appareil et, en cas de doute, réinstaller Windows.\n\nAttention : seuls 6 antivirus sur 64 détectaient le programme.",
+  "lien": "https://korben.info/eztv-pirate-malware-windows.html",
+  "cree": 14
+ },
+ {
+  "id": "v1227-korben",
+  "titre": "Korben.info change de look",
+  "theme": "Outils",
+  "date": "2026-12-27",
+  "texte": "Le blog tech Korben.info a un nouveau design. Une barre en bas de l'écran donne accès aux logiciels, aux services, à la recherche et au mode sombre.\n\nDeux nouveautés :\n- Korben Bot, une IA qui répond à partir des articles du site. L'auteur prévient qu'elle peut se tromper.\n- Korben Care, un guide pas à pas en cas de problème (piratage, photos effacées, téléphone dans l'eau).",
+  "lien": "https://korben.info/bienvenue-nouveau-korben-info.html",
+  "cree": 13
+ },
+ {
+  "id": "v1226-ia",
+  "titre": "L'IA peut faire changer d'avis, en bien ou en mal",
+  "theme": "Intelligence artificielle",
+  "date": "2026-12-26",
+  "texte": "Une étude a fait discuter 1 730 Américains avec GPT-4o pendant 5 minutes sur une idée fausse à laquelle ils croyaient. Ensuite, 29 % ont choisi la version la plus exacte des faits.\n\nLimite : il n'y avait pas de groupe témoin et la mesure a été faite juste après. On ne sait donc pas si l'effet dure.\n\nUne autre étude montre le danger inverse : si on demande à l'IA de défendre un complot, elle convainc presque aussi bien.\n\nÀ retenir : se méfier d'une IA qui nous donne toujours raison.",
+  "lien": "https://korben.info/ia-idees-fausses-cinq-minutes.html",
+  "cree": 12
+ },
+ {
+  "id": "v1225-store",
+  "titre": "Korben Store : les logiciels faits par Korben",
+  "theme": "Outils",
+  "date": "2026-12-25",
+  "texte": "Le Korben Store recense plus de 130 logiciels vérifiés. Cette page présente ceux que Korben a créés lui-même.\n\nLes deux principaux :\n- KORBEN DNS : installe un résolveur DNS (Unbound) directement sur l'ordinateur, sans passer par un intermédiaire. Pour Windows, macOS et Linux.\n- Korben Remote Desktop : contrôle un ordinateur à distance par le réseau local ou un VPN privé, sans compte cloud ni abonnement.",
+  "lien": "https://korben.info/korben-store-logiciels/",
+  "cree": 11
+ },
+ {
+  "id": "v1224-claude",
+  "titre": "Claude peut enregistrer des mots de passe",
+  "theme": "Intelligence artificielle",
+  "date": "2026-12-24",
+  "texte": "L'IA Claude peut garder l'identifiant et le mot de passe d'un site pour s'y reconnecter seule. La fonction est en bêta, pour les abonnés payants aux États-Unis.\n\nDeux réglages : demander l'accord à chaque connexion, ou toujours autoriser.\n\nLes risques : les identifiants sont stockés chez Anthropic, qui détient la clé de chiffrement. Supprimer un identifiant ne déconnecte pas Claude : la session peut rester ouverte jusqu'à 7 jours.\n\nConseil de l'article : garder son gestionnaire de mots de passe et choisir l'accord à chaque fois.",
+  "lien": "https://korben.info/claude-peut-desormais-retenir-vos-mots-de-passe-et-se-connecter-pour-vous.html",
+  "cree": 10
+ },
+ {
+  "id": "v1224-vast",
+  "titre": "DataEnclave : protéger les modèles d'IA et les données",
+  "theme": "Cybersécurité",
+  "date": "2026-12-24",
+  "texte": "Les créateurs d'IA hésitent à installer leurs modèles chez un hébergeur, par peur qu'on les copie. VAST Data propose DataEnclave pour les rassurer.\n\nLe principe : le modèle tourne dans une machine virtuelle dont la mémoire est chiffrée. Il n'est déchiffré qu'après une vérification du matériel et de la configuration. Chacun garde ses propres clés.\n\nLimites : cela ne marche qu'avec les GPU Nvidia pour l'instant, et le prompt peut rester visible pour le fournisseur du modèle.\n\nSortie prévue au premier trimestre 2027.",
+  "lien": "https://www.lemagit.fr/actualites/366656118/DataEnclave-VAST-met-linformatique-confidentielle-au-service-des-fournisseurs-de-LLM",
+  "cree": 9
+ },
+ {
+  "id": "v1224-friend",
+  "titre": "Friend : un ami IA à 999 dollars par mois",
+  "theme": "Intelligence artificielle",
+  "date": "2026-12-24",
+  "texte": "Friend est un pendentif avec un micro, relié à une IA qui joue le rôle d'un ami. Il coûte maintenant 999 dollars par mois hors taxes.\n\nIl écoute la journée, envoie des messages de lui-même, va sur le web et peut faire des achats après accord.\n\nPourquoi si cher : selon son créateur, un utilisateur actif coûte 500 à 900 dollars par mois en calculs d'IA.\n\nSans le pendentif, on a 50 messages gratuits, puis c'est 199 dollars par mois.\n\nQuestion à se poser : un micro qui écoute toute la journée pose un vrai problème de vie privée.",
+  "lien": "https://korben.info/payeriez-vous-999-dollars-par-mois-pour-un-ami-ia-friend-dit-oui.html",
+  "cree": 8
+ },
+ {
+  "id": "v1224-papercut",
+  "titre": "Alerte PaperCut : serveurs d'impression attaqués",
+  "theme": "Cybersécurité",
+  "date": "2026-12-24",
+  "texte": "Le CERT-FR alerte sur PaperCut NG et MF, des logiciels de gestion d'impression. Des attaques préparées avec l'aide de l'IA visent déjà les serveurs accessibles depuis Internet.\n\nVersions touchées : 24 et avant, 25 avant la 25.0.15, 26 avant la 26.0.8.\n\nLe correctif est prévu le 29 décembre 2026. Les détails des failles seront publiés le même jour. La mise à jour du 10 décembre ne suffit pas.\n\nEn attendant : bloquer tout accès depuis Internet, passer par un VPN pour l'administration et chercher des signes d'intrusion (comptes inconnus, journaux effacés, redémarrages bizarres).",
+  "lien": "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-025",
+  "cree": 7
+ },
+ {
+  "id": "v1224-kassis",
+  "titre": "Kassis 1.2 : la dictée vocale en local sur Mac",
+  "theme": "Outils",
+  "date": "2026-12-24",
+  "texte": "Kassis est une application Mac qui transforme la voix en texte. Tout se fait sur l'ordinateur, sans cloud.\n\nLa version 1.2 apporte :\n- une interface refaite ;\n- des modèles d'IA plus légers (465 Mo pour le plus petit des nouveaux) ;\n- la traduction dans 102 langues ;\n- des réglages différents selon l'application utilisée.\n\nL'intérêt : la voix ne part pas sur Internet, ce qui protège la vie privée.",
+  "lien": "https://korben.info/kassis-1-2-dictee-vocale-mac.html",
+  "cree": 6
+ },
+ {
+  "id": "v1224-bios",
+  "titre": "Windows 11 : la fin du BIOS Legacy",
+  "theme": "Systèmes",
+  "date": "2026-12-24",
+  "texte": "La prochaine version de Windows 11 et de Windows Server ne démarrera plus sur un PC en BIOS Legacy. Il faudra obligatoirement l'UEFI.\n\nAvant, on pouvait contourner cette règle. Ce ne sera plus possible, car Microsoft retire le code qui sert au démarrage.\n\nPourquoi : l'ancien BIOS ne permet pas le Secure Boot, qui protège le démarrage.\n\nLes versions de test sont concernées dès janvier 2027. Sur un PC en Legacy, Windows Update ne proposera pas la nouvelle version.",
+  "lien": "https://www.it-connect.fr/windows-11-fin-bios-legacy-uefi/",
+  "cree": 5
+ },
+ {
+  "id": "v1223-syncthing",
+  "titre": "Syncthing : une faille laissait fuiter des dossiers",
+  "theme": "Cybersécurité",
+  "date": "2026-12-23",
+  "texte": "Syncthing synchronise des dossiers entre plusieurs appareils. Une faille permettait à un appareil autorisé sur un seul dossier de lire des morceaux des autres, même des clés SSH.\n\nLa cause : une zone de mémoire était réutilisée sans être vidée.\n\nVersions touchées : de la 1.12.0 à la 2.1.7. L'attaquant doit déjà être un appareil accepté, et il ne choisit pas ce qu'il reçoit.\n\nQue faire : passer à la version 2.2.0 sur tous les appareils et changer les clés qui ont pu passer par un appareil peu sûr.",
+  "lien": "https://korben.info/syncthing-faille-isolation-dossiers.html",
+  "cree": 4
+ },
+ {
+  "id": "v1223-proxmox",
+  "titre": "Proxmox : de la console à l'accès root",
+  "theme": "Cybersécurité",
+  "date": "2026-12-23",
+  "texte": "Proxmox VE sert à gérer des machines virtuelles et des conteneurs. Deux failles permettent à un compte qui a seulement le droit d'ouvrir une console de devenir root sur le serveur.\n\nLes failles : CVE-2026-157866 et CVE-2026-157312 (score de 9,9 sur 10).\n\nQue faire :\n- Mettre à jour : spiceterm 3.4.3 et vncterm 1.9.3 minimum.\n- Donner le droit console seulement aux administrateurs de confiance.\n- Quitter Proxmox 8, qui n'est plus suivi et reste vulnérable, pour Proxmox 9.",
+  "lien": "https://korben.info/proxmox-cve-2026-157312-console-root.html",
+  "cree": 3
+ },
+ {
+  "id": "v1223-openwrt",
+  "titre": "OpenWrt : une faille de 13 ans sur les routeurs",
+  "theme": "Cybersécurité",
+  "date": "2026-12-23",
+  "texte": "OpenWrt est un système libre pour routeurs. Une faille critique dans son serveur web (uhttpd) permet de prendre le contrôle du routeur en root, sans mot de passe.\n\nElle existe depuis 2013. L'attaquant doit pouvoir atteindre l'interface web du routeur, en général depuis le réseau local.\n\nQue faire : installer la version 25.12.7. Si ce n'est pas possible tout de suite, limiter l'accès à l'interface web.",
+  "lien": "https://www.it-connect.fr/faille-openwrt-uhttpd-acces-root/",
+  "cree": 2
+ },
+ {
+  "id": "v1223-coinbase",
+  "titre": "Coinbase : des pièces d'identité exposées chez un prestataire",
+  "theme": "Cybersécurité",
+  "date": "2026-12-23",
+  "texte": "Des données de clients de Coinbase ont fuité. Le piratage a eu lieu chez Au10tix, l'entreprise qui vérifiait les identités.\n\nDonnées exposées : noms, dates de naissance, numéros de pièces d'identité et liens vers les photos des documents. D'après Coinbase, les mots de passe et les données bancaires ne sont pas touchés.\n\nLe nombre total de victimes est inconnu. Au Texas, 17 382 personnes sont concernées.\n\nÀ retenir : la sécurité dépend aussi des prestataires. Et si un message parle de cette fuite, ne pas cliquer et passer par le site officiel.",
+  "lien": "https://korben.info/votre-piece-didentite-a-fuite-chez-coinbase-ce-nest-pas-sa-faute.html",
+  "cree": 1
+ }
+]
