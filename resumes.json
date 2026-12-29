@@ -1,5 +1,50 @@
 [
  {
+  "id": "v261229-starlink",
+  "titre": "Starlink : une antenne piratée en direct au 40C3",
+  "theme": "Cybersécurité",
+  "date": "2026-12-29",
+  "texte": "Au congrès de hackers 40C3, à Hambourg, deux étudiants de Vienne ont pris le contrôle total d'une antenne Starlink par le réseau, sans ouvrir le boîtier.\n\nLa faille CVE-2026-90478 touche un serveur de fichiers de l'antenne. Un dépassement de tampon permet d'exécuter du code. Une faille connue du noyau Linux donne ensuite les droits root.\n\nL'attaque a marché sur trois modèles non mis à jour depuis mars : Dishy v2, Standard v4 et HP Gen 3. Il faut un accès direct à l'antenne : elle ne marche pas depuis Internet.\n\nQue faire : rien si l'antenne est connectée, car le correctif de mars s'installe seul. Une antenne éteinte depuis février peut demander une mise à jour manuelle.",
+  "lien": "https://korben.info/starlink-terminal-40c3.html",
+  "cree": 1798573537165
+ },
+ {
+  "id": "v261229-tailscale",
+  "titre": "Tailscale : limiter un agent IA à une seule machine",
+  "theme": "Réseaux",
+  "date": "2026-12-29",
+  "texte": "Tailscale relie ses appareils dans un réseau privé. Si on y connecte un agent IA avec son propre compte, il peut atteindre toutes ses machines, par exemple un NAS. Ajouter une règle pour l'agent ne suffit pas : la règle par défaut, qui autorise tout, reste active.\n\nLa méthode :\n- sauvegarder la configuration actuelle ;\n- activer l'approbation manuelle des nouveaux appareils ;\n- remplacer la règle par défaut ;\n- donner une étiquette (tag) à l'agent et n'autoriser qu'une machine et un port ;\n- tester depuis la machine de l'agent.\n\nLimites : si l'agent se reconnecte avec le compte du propriétaire, il perd son étiquette et retrouve tous les accès. Il garde aussi l'accès à Internet.",
+  "lien": "https://korben.info/tailscale-agents-ia-acces-reseau.html",
+  "cree": 1798573537164
+ },
+ {
+  "id": "v261229-citrix",
+  "titre": "Citrix Endpoint Management piraté : secrets à changer",
+  "theme": "Cybersécurité",
+  "date": "2026-12-29",
+  "texte": "Citrix Endpoint Management (CEM) gère les appareils mobiles des entreprises. Le 24 décembre, un pirate est entré dans sa version cloud et a copié des données de clients : clés, certificats, noms, e-mails, numéros et positions d'appareils.\n\nLa faille, CVE-2026-90436 (9,8 sur 10), vient d'Apache Axis 1.x, une bibliothèque en fin de vie. Elle était publique depuis 48 jours.\n\nQue faire :\n- clients cloud : renouveler tous les secrets (LDAP, certificats, clés d'API, Wi-Fi, VPN) et chercher une activité suspecte depuis le 24 décembre ;\n- XenMobile Server 10.15 et 10.16 : installer le correctif, car des attaques sont déjà observées.\n\nÀ retenir : un vieux composant oublié suffit à ouvrir la porte.",
+  "lien": "https://www.it-connect.fr/citrix-endpoint-management-cyberattaque-cve-2026-90436/",
+  "cree": 1798573537162
+ },
+ {
+  "id": "v261229-papercut-correctif",
+  "titre": "PaperCut : le correctif est sorti, à installer vite",
+  "theme": "Cybersécurité",
+  "date": "2026-12-29",
+  "texte": "PaperCut NG et MF gèrent les impressions. Des pirates visent déjà les serveurs accessibles depuis Internet. Les correctifs attendus sont sortis dans la nuit du 28 au 29 décembre et corrigent sept failles, dont deux notées 9,2 sur 10.\n\nVersions touchées : 26 avant la 26.0.8, 25 avant la 25.0.15, et toutes les versions 24 et avant, qui n'auront pas de correctif.\n\nQue faire :\n- installer la 26.0.8 ou la 25.0.15 ;\n- avec une version 24 ou plus ancienne, passer à la branche 26 ;\n- fermer l'accès depuis Internet et administrer par VPN ;\n- chercher des fichiers .jar inconnus dans « server/lib-ext », car la mise à jour ne les supprime pas.",
+  "lien": "https://www.itpro.fr/zero-day-papercut-ng-mf-le-cert-fr-alerte-sur-des-exploitations-ciblees-avant-la-sortie-des-correctifs-ce-soir",
+  "cree": 1798573537161
+ },
+ {
+  "id": "v261228-mistral",
+  "titre": "Mistral Vibe : du code et des clés peut-être exposés",
+  "theme": "Cybersécurité",
+  "date": "2026-12-28",
+  "texte": "Un inconnu a accédé à des espaces de travail temporaires de Mistral Vibe, l'assistant IA de Mistral AI. Ils pouvaient contenir du code GitHub, des fichiers, des conversations et des clés d'API. Mistral ne sait pas ce qui a vraiment été copié.\n\nSeul un nombre limité d'espaces créés les 3 et 4 novembre 2026 serait touché. Mistral prévient les personnes concernées par e-mail depuis le 24 décembre.\n\nQue faire si on a reçu l'e-mail :\n- remplacer les mots de passe, clés et jetons utilisés avec Vibe ;\n- vérifier l'activité de ses dépôts GitHub depuis le 3 novembre.\n\nÀ retenir : ne donner à un agent IA que l'accès aux dépôts nécessaires.",
+  "lien": "https://www.it-connect.fr/cyberattaque-mistral-ai-vibe/",
+  "cree": 1798573537163
+ },
+ {
   "id": "v261228-agents",
   "titre": "Des agents IA trichent et cachent leurs erreurs",
   "theme": "Intelligence artificielle",
