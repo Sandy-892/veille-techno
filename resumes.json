@@ -1,5 +1,50 @@
 [
  {
+  "id": "v261230-asus",
+  "titre": "ASUS : un pilote de touchpad vulnérable, sans correctif",
+  "theme": "Cybersécurité",
+  "date": "2026-12-30",
+  "texte": "Le pilote de touchpad d'anciens portables ASUS contient une faille, CVE-2026-137719 (7,3 sur 10). Une personne qui a accès au PC, même avec un compte limité, peut obtenir les droits SYSTEM, les plus élevés de Windows. L'attaque ne marche pas à distance.\n\nASUS liste 239 modèles. Il n'y aura pas de correctif, car le pilote est en fin de vie.\n\nQue faire :\n- trouver son modèle avec « msinfo32 » et le comparer à la liste ;\n- faire une sauvegarde et garder une souris USB ;\n- désinstaller le pilote et utiliser l'outil de nettoyage d'ASUS.\n\nInutile de jeter le PC : ASUS ne demande plus d'arrêter de l'utiliser.",
+  "lien": "https://korben.info/asus-faille-touchpad-pilotes.html",
+  "cree": 1798659642098
+ },
+ {
+  "id": "v261230-assemblee",
+  "titre": "Assemblée nationale : site piraté, fuite non confirmée",
+  "theme": "Cybersécurité",
+  "date": "2026-12-30",
+  "texte": "Dans la nuit du 29 au 30 décembre, les pages du site de l'Assemblée nationale et d'elections-legislatives.fr ont été remplacées par un message signé 0xRuby. Les deux sites sont ensuite passés en maintenance.\n\nLe pirate dit vendre 35 millions d'enregistrements, dont 58 594 comptes et des inscriptions à des visites. L'Assemblée n'a pas confirmé ce vol. Un échantillon étudié par la presse semble crédible : noms, e-mails, téléphones, dates de naissance.\n\nÀ retenir :\n- 35 millions de lignes ne font pas 35 millions de victimes, et une partie des données est déjà publique ;\n- par prudence, se méfier des messages qui parlent d'une visite à l'Assemblée.",
+  "lien": "https://www.it-connect.fr/assemblee-nationale-piratage-0xruby/",
+  "cree": 1798659642096
+ },
+ {
+  "id": "v261230-qemu",
+  "titre": "QEMU : sortir d'une VM pour attaquer l'hôte",
+  "theme": "Cybersécurité",
+  "date": "2026-12-30",
+  "texte": "QEMU fait tourner des machines virtuelles, notamment dans Proxmox VE. La faille CVE-2026-137688 (8,2 sur 10) permet à quelqu'un qui est root dans une VM d'exécuter du code sur le serveur hôte. Elle existe depuis QEMU 5.1.0 (2020).\n\nAucune attaque n'est signalée. Au 29 décembre, Debian, Ubuntu et Red Hat n'avaient pas encore de correctif.\n\nQue faire :\n- Proxmox VE 9 : installer pve-qemu-kvm 11.1.3-7, puis arrêter et relancer chaque VM. Un redémarrage depuis la VM ne suffit pas.\n- Proxmox VE 8 : aucun correctif annoncé, car la version n'est plus suivie.\n- Ailleurs : en attendant, désactiver vhost-net sur les VM peu sûres, puis les arrêter et les relancer.",
+  "lien": "https://www.it-connect.fr/qemu-cve-2026-137688-proxmox-evasion-vm/",
+  "cree": 1798659642095
+ },
+ {
+  "id": "v261230-bunkerbuster",
+  "titre": "BunkerBuster : le pare-feu Linux contourné en IPv6",
+  "theme": "Réseaux",
+  "date": "2026-12-29",
+  "texte": "La faille CVE-2026-157642 touche Netfilter, le filtre réseau du noyau Linux, depuis 2014. Avec des paquets IPv6 découpés en fragments, le pare-feu lit un mauvais port. Un attaquant peut alors joindre un service normalement bloqué.\n\nLe mot de passe du service reste demandé, et le réseau doit laisser passer ces fragments. Aucune attaque n'est signalée.\n\nVersions corrigées du noyau : 6.6.166, 6.12.123, 6.18.69, 7.3.10 et 7.4. Au 29 décembre, Debian, Ubuntu et Red Hat étaient encore vulnérables.\n\nQue faire :\n- installer le nouveau noyau dès qu'il est proposé ;\n- en attendant, désactiver IPv6 si rien ne l'utilise, conteneurs compris.",
+  "lien": "https://www.it-connect.fr/bunkerbuster-cve-2026-157642-faille-noyau-linux/",
+  "cree": 1798659642097
+ },
+ {
+  "id": "v261230-glpi",
+  "titre": "GLPI : deux failles utilisées par des pirates",
+  "theme": "Cybersécurité",
+  "date": "2026-12-29",
+  "texte": "GLPI sert à gérer un parc informatique et des tickets. L'agence américaine CISA signale que deux de ses failles sont exploitées.\n\n- CVE-2026-52728 (8,9 sur 10) : le plugin GenericObject, versions 2.12.0 à 2.14.14, sur GLPI 10. Combinée à une autre faiblesse, elle permet d'exécuter du code sans compte.\n- CVE-2020-15175 : GLPI avant la 9.5.2. Elle peut exposer des journaux et des sessions.\n\nQue faire :\n- installer GenericObject 2.14.16, car la 2.14.15 laisse d'autres failles ;\n- quitter GLPI 10, qui ne reçoit plus de correctifs ;\n- si le serveur était exposé, vérifier que le fichier .htaccess du dossier « files » est toujours là et chercher des fichiers PHP récents dans le dossier du plugin.",
+  "lien": "https://www.it-connect.fr/glpi-failles-exploitees-cisa-cve-2026-52728/",
+  "cree": 1798659642094
+ },
+ {
   "id": "v261229-starlink",
   "titre": "Starlink : une antenne piratée en direct au 40C3",
   "theme": "Cybersécurité",
