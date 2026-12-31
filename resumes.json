@@ -1,5 +1,50 @@
 [
  {
+  "id": "v261231-parcoursup",
+  "titre": "Parcoursup : le site d'information piraté",
+  "theme": "Cybersécurité",
+  "date": "2026-12-31",
+  "texte": "Le pirate 0xRuby a publié la base du site d'information parcoursup.gouv.fr : environ 2 millions d'enregistrements. Ce site est séparé de la plateforme où l'on dépose ses vœux. Selon le ministère, aucune donnée personnelle de candidat n'est touchée.\n\nLa base contient surtout des questionnaires anonymes sur les études d'infirmier et des contenus déjà publics. Elle contient aussi 66 comptes d'administrateurs, presque tous avec leur mot de passe haché.\n\nLe site est hors ligne. Son retour est prévu début janvier.\n\nQue faire :\n- administrateurs : changer son mot de passe, partout où il a servi ;\n- candidats : se méfier des faux messages Parcoursup.",
+  "lien": "https://www.it-connect.fr/parcoursup-piratage-site-information-decembre-2026/",
+  "cree": 1798746016968
+ },
+ {
+  "id": "v261231-unifi",
+  "titre": "UniFi OS : une faille permet d'entrer sans compte",
+  "theme": "Réseaux",
+  "date": "2026-12-31",
+  "texte": "UniFi OS équipe les box, pare-feu, NAS et enregistreurs vidéo d'Ubiquiti. Dix failles sont corrigées, dont trois critiques.\n\nLa CVE-2026-162357 (9 sur 10) permet de contourner la connexion sans compte, si l'attaquant peut joindre l'appareil et sous certaines conditions non précisées. Deux autres (9,6 sur 10) permettent, avec un simple compte, de modifier des utilisateurs dans un annuaire lié, comme Active Directory.\n\nAucune attaque n'était signalée au 30 décembre.\n\nVersions à installer au minimum :\n- Dream Machine, Cloud Gateway, NVR, NAS : 6.1.13 ;\n- UniFi OS Server : 6.0.27 ;\n- Express 7 : 5.2.18 ;\n- Express : 4.0.28.\n\nCommencer par les appareils visibles depuis Internet.",
+  "lien": "https://www.it-connect.fr/unifi-os-faille-critique-cve-2026-162357/",
+  "cree": 1798746016967
+ },
+ {
+  "id": "v261231-confusedtcp",
+  "titre": "ConfusedTCP : un serveur Linux planté à distance",
+  "theme": "Cybersécurité",
+  "date": "2026-12-31",
+  "texte": "La faille CVE-2026-157840 (9,8 sur 10) touche le réseau du noyau Linux depuis 2012. Sans compte, un attaquant peut faire planter un serveur qui utilise IPv4 et IPv6 et a un port TCP ouvert. Un test a pris 48 minutes.\n\nPrendre le contrôle en root a marché en laboratoire, mais c'est difficile. Le code d'attaque n'est pas publié.\n\nQue faire :\n- Debian 12 et 13, Proxmox VE 9 : installer le nouveau noyau, puis redémarrer ;\n- Ubuntu, Red Hat et SUSE : pas encore de correctif au 31 décembre ;\n- en attendant, appliquer la règle iptables donnée dans l'article. Elle ne protège pas certains tunnels L2TP, qui demandent un autre réglage.",
+  "lien": "https://www.it-connect.fr/confusedtcp-cve-2026-157840-faille-noyau-linux/",
+  "cree": 1798746016966
+ },
+ {
+  "id": "v261231-p7",
+  "titre": "iPhone : le logiciel espion P7 vole les mots de passe",
+  "theme": "Cybersécurité",
+  "date": "2026-12-30",
+  "texte": "P7 infecte les iPhone pas à jour, surtout sous iOS 18, quand on visite un site piégé. Les appâts sont de faux sites de streaming ou de mini-séries. Il y a des milliers de victimes dans plus de 90 pays, dont la France.\n\nIl vole les mots de passe du trousseau, les portefeuilles de cryptomonnaies, les notes et les conversations WhatsApp, Telegram et WeChat. Il cache l'adresse de ses serveurs dans des logos, comme celui de Nike.\n\nQue faire :\n- mettre à jour : les failles sont corrigées depuis iOS 18.7.7 et 26.3 ;\n- en cas de doute, redémarrer arrête P7, mais il faut aussi changer ses mots de passe.",
+  "lien": "https://www.it-connect.fr/malware-p7-iphone-logos-nike-facebook/",
+  "cree": 1798746016969
+ },
+ {
+  "id": "v261231-vcenter",
+  "titre": "VMware vCenter : une faille de décembre est exploitée",
+  "theme": "Cybersécurité",
+  "date": "2026-12-30",
+  "texte": "vCenter gère les serveurs de machines virtuelles VMware. La faille CVE-2026-149566 (7,2 sur 10) permet de lancer des commandes sur le serveur. L'agence américaine CISA a confirmé le 30 décembre qu'elle est exploitée.\n\nL'attaquant doit déjà être administrateur de vCenter. Mais deux autres failles, corrigées en novembre, peuvent donner cet accès sans mot de passe.\n\nVersions touchées : 8.0 U3m, 9.0.2.0300, 9.1.2 et toutes les plus anciennes.\n\nQue faire :\n- installer la 8.0 U3n, la 9.0.2.0400 ou la 9.1.2.0100 ;\n- ne pas se contenter du correctif de novembre, car il ne couvre pas cette faille.",
+  "lien": "https://www.it-connect.fr/vmware-vcenter-cve-2026-149566-faille-exploitee/",
+  "cree": 1798746016965
+ },
+ {
   "id": "v261230-asus",
   "titre": "ASUS : un pilote de touchpad vulnérable, sans correctif",
   "theme": "Cybersécurité",
