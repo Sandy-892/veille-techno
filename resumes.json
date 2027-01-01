@@ -1,5 +1,41 @@
 [
  {
+  "id": "v270101-grok",
+  "titre": "Grok 5 arrive en bêta limitée",
+  "theme": "Intelligence artificielle",
+  "date": "2027-01-01",
+  "texte": "SpaceXSI (ex-xAI), l'entreprise d'IA d'Elon Musk, a présenté Grok 5 le 31 décembre.\n\nSelon ses propres chiffres, il obtient 60 points sur l'indice Artificial Analysis, contre 34 pour Grok 4.7. Il reste derrière Claude Opus 5.6 (65) et GPT-6.3 Astra (61).\n\nQui peut l'utiliser : les abonnés Ultra (210 € hors taxes par mois), des testeurs invités et quelques entreprises choisies pour l'API. Aucune date n'est donnée pour les autres.\n\nÀ retenir : une partie des tests vient d'entreprises liées à Elon Musk, et la comparaison de prix mise en avant n'utilise pas les mêmes réglages. Il faut donc prendre ces chiffres avec prudence.",
+  "lien": "https://www.it-connect.fr/grok-5-beta-ia-elon-musk/",
+  "cree": 1798832715006
+ },
+ {
+  "id": "v270101-github",
+  "titre": "GitHub Actions : une faille corrigée en urgence",
+  "theme": "Cybersécurité",
+  "date": "2026-12-31",
+  "texte": "GitHub Actions lance automatiquement des tests et des déploiements. Le 30 décembre, beaucoup de tâches sont restées en attente. La cause : GitHub corrigeait en urgence une faille de sécurité.\n\nElle pouvait permettre de compromettre certains workflows. GitHub a vu une activité liée à cette faille et a désactivé les comptes concernés. Les jetons d'un seul client ont été exposés, et il a été prévenu.\n\nQue faire : rien, selon GitHub, même avec ses propres runners. Il n'est pas demandé de changer ses secrets.\n\nÀ retenir : les détails techniques ne sont pas encore publiés. GitHub a promis un rapport complet.",
+  "lien": "https://www.it-connect.fr/github-actions-faille-corrigee-perturbations/",
+  "cree": 1798832715004
+ },
+ {
+  "id": "v270101-nsa",
+  "titre": "Chiffrement : P-256 et Ed25519 à remplacer d'ici fin 2027",
+  "theme": "Cybersécurité",
+  "date": "2026-12-31",
+  "texte": "La NSA et d'autres agences américaines ont nommé les algorithmes de chiffrement jugés fragiles. Aucune attaque réelle ni aucun détail technique n'est publié.\n\nÀ remplacer tout de suite : DSA, les groupes Diffie-Hellman 22, 23 et 24 (VPN IPsec) et la cryptographie à base de couplages.\n\nÀ remplacer avant fin 2027 : les courbes elliptiques de moins de 384 bits, comme P-256 (certificats web) et Ed25519 (clés SSH).\n\nQue faire :\n- VPN IPsec : passer au groupe 20 ;\n- nouvelles clés : P-384 ou RSA 3072 bits au minimum ;\n- activer l'échange de clés hybride, qui ajoute une protection post-quantique.",
+  "lien": "https://www.it-connect.fr/nsa-algorithmes-fragilises-p-256-ed25519/",
+  "cree": 1798832715003
+ },
+ {
+  "id": "v270101-omada",
+  "titre": "TP-Link Omada : une faille critique sur le contrôleur",
+  "theme": "Cybersécurité",
+  "date": "2026-12-31",
+  "texte": "Omada Controller gère les bornes Wi-Fi, switchs et passerelles TP-Link. La faille CVE-2026-126502 (9,3 sur 10) permet à un attaquant qui peut joindre un service interne du contrôleur d'y exécuter du code. Cinq autres failles sont corrigées.\n\nAucune attaque n'était signalée au 31 décembre.\n\nVersions à installer au minimum :\n- logiciel Windows et Linux : 6.4.0.53 ;\n- OC220 : 1.8.12 (V1) ou 2.7.12 (V2) ;\n- OC300 : 1.37.12 ;\n- OC400 : 1.15.12.\n\nAttention : la 6.4 ne gère plus les équipements limités au protocole ECSP v1. Il faut d'abord mettre à jour leur firmware.",
+  "lien": "https://www.it-connect.fr/tp-link-omada-controller-faille-cve-2026-126502/",
+  "cree": 1798832715002
+ },
+ {
   "id": "v261231-parcoursup",
   "titre": "Parcoursup : le site d'information piraté",
   "theme": "Cybersécurité",
@@ -25,6 +61,15 @@
   "texte": "La faille CVE-2026-157840 (9,8 sur 10) touche le réseau du noyau Linux depuis 2012. Sans compte, un attaquant peut faire planter un serveur qui utilise IPv4 et IPv6 et a un port TCP ouvert. Un test a pris 48 minutes.\n\nPrendre le contrôle en root a marché en laboratoire, mais c'est difficile. Le code d'attaque n'est pas publié.\n\nQue faire :\n- Debian 12 et 13, Proxmox VE 9 : installer le nouveau noyau, puis redémarrer ;\n- Ubuntu, Red Hat et SUSE : pas encore de correctif au 31 décembre ;\n- en attendant, appliquer la règle iptables donnée dans l'article. Elle ne protège pas certains tunnels L2TP, qui demandent un autre réglage.",
   "lien": "https://www.it-connect.fr/confusedtcp-cve-2026-157840-faille-noyau-linux/",
   "cree": 1798746016966
+ },
+ {
+  "id": "v270101-gemini",
+  "titre": "Google : du code de Gemini 4 volé à Noël",
+  "theme": "Cybersécurité",
+  "date": "2026-12-30",
+  "texte": "Les 24 et 25 décembre, un intrus a volé une partie du code de deux modèles d'IA de Google : Gemini 4 Hydrogen et Gemini 4 Carbon. Il est passé par un environnement de test dans le cloud, grâce à une faille liée à un identifiant d'employé. L'accès est maintenant bloqué.\n\nGoogle n'a pas vu d'accès aux données des clients ou des utilisateurs, ni de modification des modèles. L'enquête continue.\n\nCe qu'on ne sait pas : quel code a été copié, et si les poids des modèles (le résultat de l'entraînement) ont aussi été pris.\n\nÀ retenir : un environnement de test doit être aussi bien protégé que le reste.",
+  "lien": "https://korben.info/google-sest-fait-voler-du-code-de-gemini-4-pendant-noel.html",
+  "cree": 1798832715005
  },
  {
   "id": "v261231-p7",
